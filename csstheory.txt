@@ -1,0 +1,79 @@
+Theory Questions :
+
+CSS (10 Qs)
+
+11) What is the difference between relative units (em/rem) and absolute units (px, pt) in CSS?
+ans: Absolute units (px, pt) Fixed, dont change with screen size.
+
+Relative units (em/rem)  Scale relative to parent (em) or root (rem) font-size.
+
+
+
+12) What is the difference between inline CSS, internal CSS, and external CSS? Which is better for large projects?
+ans: Inline CSS - Written inside an elements style attribute Quick fixes .
+Internal CSS - Written in <style> inside <head> Single-page styling .
+External CSS - Written in a separate .css file, linked with <link> Best for large projects.
+
+
+
+13) What is the difference between absolute, relative, and fixed positioning in CSS?
+ans: Relative - Positioned relative to its normal place.
+Absolute - Positioned relative to the nearest positioned ancestor.
+Fixed - Stays fixed relative to the viewport, even on scroll.
+
+
+
+14) What is the difference between display: none; and visibility: hidden;?
+ans: display: none - Element is removed from layout no space.
+visibility: hidden - Element is invisible but still takes up space.
+
+
+
+15) What is the difference between inline-block and block elements in CSS?
+ans:Block - Starts on new line, takes full width.
+
+Inline-block - Behaves like inline on same line but allows block properties width, height, margin.
+
+
+
+16. What is the difference between z-index values? When does z-index not work?
+ans:Controls stacking order of overlapping elements. Higher z-index = above lower. Doesnt work unless the element has position relative, absolute, fixed, sticky.
+
+.box1 { position: relative; z-index: 10; }
+
+
+
+17) What is the difference between position: sticky; and position: fixed;?
+ans:Fixed - Always stays in viewport, no matter scroll.
+
+Sticky - Stays relative until a threshold, then sticks while scrolling.
+
+
+
+18. What is the difference between flexbox and grid layout systems?
+ans:Flexbox - One-dimensional row or column. Good for aligning items.
+
+Grid - Two-dimensional rows + columns. Best for full page layouts.
+
+
+
+19. What is the difference between min-width, max-width, and width in CSS?
+ans: width - Fixed size.
+
+min-width - Smallest allowed size.
+
+max-width - Largest allowed size.
+
+div { width: 50%; min-width: 200px; max-width: 800px; }
+
+
+
+20. What are pseudo-classes in CSS? Give examples like :hover, :first-child.
+ans: Used to style elements in a specific state.
+Examples:
+
+a:hover { color: red; }           
+p:first-child { font-weight: bold; }
+input:focus { border: 2px solid blue; } 
+
+

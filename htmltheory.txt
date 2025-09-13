@@ -1,0 +1,126 @@
+Theory Questions :
+
+HTML (10 Qs)
+
+1) What is the difference between <section>, <article>, and <div> tags?
+ans: the difference between tag is 
+1.<section> tag - that tag used in a html for theame section for example and special block can create on website this tag used.
+<section> tag are used for a website to show website neet and clean section are create so many option can show on website and 
+easy to handle the code also that is a difference.
+example:
+<section>
+  <h2> Services</h2>
+  <p> web development </p>
+</section>
+
+
+2.<article> tag -Represents self-contained, independent content that could be reused elsewhere. For blog posts, news articles, forum posts, or any piece of content that makes sense on its own.
+example:
+<article>
+  <h2>Blog Post Title</h2>
+  <p>This blog post </p>
+</article>
+
+3.<div> -A generic container with no semantic meaning. For styling/layout with CSS or grouping elements when no better semantic tag fits.
+example:
+<div class="container">
+  <p>This is  container for styling.</p>
+</div>
+
+
+2) Why do we use the <meta charset="UTF-8"> tag?
+ans: we are use this in our html code for a <meta charset="UTF-8"> tag It defines the character encoding of the webpage.
+
+UTF-8 supports almost all characters (English + symbols + emojis + international languages).
+
+Without it, special characters may show incorrectly 
+
+<meta charset="UTF-8">
+
+
+3) What is the difference between inline elements and block-level elements? Give 2 examples of each.
+
+ans: Block-level- Always start on a new line, take up the full width available.
+  Examples: <div>, <p>
+   Inline**: Do not start on a new line, only take the width needed.
+  Examples: <span>, <a>
+example:
+<p>This is a <span style="color:red">red word</span> in a block of text.</p>
+
+
+4) What is the difference between <ol>, <ul>, and <dl> lists in HTML?
+
+<ol>- Ordered list is a numbered.
+<ul> - Unordered list is a bulleted.
+<dl> - Description list is a description.
+
+example:
+<ol>
+  <li>one </li>
+  <li> two </li>
+</ol>
+
+<ul>
+  <li>Apple</li>
+  <li>Banana</li>
+</ul>
+
+<dl>
+  <dt>HTML</dt>
+  <dd>HyperText Markup Language</dd>
+</dl>
+
+
+5. What is the difference between the <head> and <body> sections of an HTML document?
+
+ans : <head>- Contains metadata title, CSS, scripts, tags ,Not visible to users.
+<body>- Contains the content visible on the page text, images, links, etc.
+
+example:
+<head>
+  <title>My Website</title>
+</head>
+<body>
+  <h1>Welcome</h1>
+</body>
+
+
+6) What is the difference between <input type="radio"> and <input type="checkbox">?
+ans: Radio- Select only one option from a group.
+  Checkbox- Select multiple options.
+
+example:
+<input type="radio" name="gender" value="male">
+<input type="radio" name="gender" value="female"> 
+
+<input type="checkbox" value="html"> 
+<input type="checkbox" value="css"> 
+
+7)  What is the purpose of the <label> tag in forms?
+
+ans: Improves accessibility, Clicking the label focuses activates the input field.
+
+example:
+<label for="email">Email:</label>
+<input type="email" id="email">
+
+
+8) Explain the difference between absolute URLs and relative URLs in HTML links.
+ans: Absolute URL- Full path with protocol domain, Works anywhere.
+  example:
+  <a href="https://www.google.com">Google</a>
+
+Relative URL- Path relative to the current file. Works only within same site.
+  example:
+  <a href="/about.html">About Us</a>
+
+
+9) What is the difference between <iframe> and <embed>?
+ans: <iframe>- Embeds another HTML document and webpage inside the current page.
+<embed>- Embeds external content like  audio, video, PDFs.
+
+
+10)  Why do we use the <alt> attribute in <img> tags?
+ans: Shows alternative text if image fails to load Improves accessibility screen readers for visually impaired users.
+example :
+<img src="logo.png" alt="Logo">
